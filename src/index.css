@@ -1,0 +1,147 @@
+:root{
+  --accent:#ff6b2d;
+  --muted:#6b7280;
+  --card:#fff;
+  --bg:#f4f6f8;
+}
+*{
+  box-sizing:border-box
+}
+body{
+  font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue"; 
+  margin:0; 
+  background-color: #ffa27a; 
+  color:#111;
+
+}
+a{
+  color:inherit; 
+  text-decoration:none
+}
+.app{
+  display:flex; 
+  flex-direction:column; 
+  min-height:100vh
+}
+main{
+  flex:1
+}
+.container{
+  max-width:1200px; 
+  margin:0 auto
+}
+.navbar{
+  background:#a5c7ea; 
+  box-shadow:0 2px 6px rgba(0,0,0,0.06); 
+  padding:12px 2rem; 
+  display:flex; 
+  gap:1rem; 
+  align-items:center; 
+  justify-content:space-between
+}
+.brand{
+  font-weight:700; 
+  font-size:1.25rem; 
+  margin-right: 600px; 
+  color:var(--accent)
+}
+.nav-links{
+  display:flex; 
+  gap:1rem; 
+  align-items:center
+}
+.btn{
+  background:var(--accent); 
+  color:white; 
+  border:none; 
+  padding:10px 14px; 
+  border-radius:8px; 
+  cursor:pointer}
+.card{
+  background:var(--card); 
+  border-radius:10px; 
+  padding:12px; 
+  box-shadow:0 4px 12px rgba(0,0,0,0.06)
+}
+.grid{
+  display:grid; 
+  gap:16px
+}
+.grid.cols-4{
+  grid-template-columns:repeat(4,1fr)
+}
+.grid.cols-3{
+  grid-template-columns:repeat(3,1fr)
+}
+.grid.cols-2{
+  grid-template-columns:repeat(2,1fr)
+}
+.car-image{
+  height:170px; 
+  object-fit:contain; 
+  width:100%;
+}
+.small{
+  font-size:0.9rem
+}
+.controls{
+  display:flex; 
+  gap:8px; 
+  align-items:center; 
+  margin-bottom:12px
+}
+.footer{
+  padding:24px; 
+  background:#111; 
+  color:#fff; 
+  text-align:center
+}
+.kv{
+  display:flex; 
+  gap:8px; 
+  align-items:center
+}
+.btn-login{
+  background-color: rgb(68, 68, 245);
+  padding: 8px;
+  padding-left: 16px;
+  padding-right: 16px;
+  border-radius: 3px;
+  color: white;
+  border: none;
+}
+
+
+.filter-bar {
+  display: flex;
+  gap: 12px;
+}
+
+.filter-bar select,
+.filter-bar input {
+  padding: 10px 14px;
+  border: 1px solid #f0f4fa;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  background: #fff;
+  transition: 0.2s ease-in-out;
+}
+
+.filter-bar input {
+  width: 230px;
+}
+
+
+.filter-bar select:hover,
+.filter-bar input:hover {
+  border-color: #100501;
+}
+
+
+.filter-bar select:focus,
+.filter-bar input:focus {
+  border-color: #100f0f;
+  box-shadow: 0 0 0 3px rgba(255, 107, 45, 0.3);
+}
+
